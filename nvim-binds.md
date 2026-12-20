@@ -100,6 +100,7 @@ Ctrl r - redo
 
 ### Function and method navigation
 
+b g - go to definition
 ä f - next function or method start
 ö f - previous function or method start
 ä Shift+f - next function or method end

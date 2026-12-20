@@ -36,6 +36,7 @@ alias dcbn="docker compose build --no-cache"
 alias dcb="docker compose build"
 alias dcu="docker compose up -d"
 alias dcd="docker compose down"
+alias dshsys1="docker exec -it sysynkt-php-fpm-nginx-1 sh"
 
 # npm
 alias nrd="npm run dev"
@@ -97,3 +98,6 @@ eval "$(starship init zsh)"
 
 unsetopt correct_all
 export PATH="$HOME/.local/bin:$PATH"
+
+# Unity CLI
+. "/Users/kristoleas/.unity/env"
