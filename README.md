@@ -13,3 +13,8 @@ brew install php
 brew install composer
 
 
+ln -s ~/git/config/.zshrc ~/.zshrc 
+ln -s ~/git/config/.tmux.conf ~/.tmux-conf
+ln -s ~/git/config/.zsh_nocorrect ~/.zsh_nocorrect
+ln -s ~/git/config/kitty/kitty.conf ~/.config/kitty/kitty.conf
+ln -s ~/git/config/starship.toml ~/.config/starship.toml 
